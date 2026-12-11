@@ -1,0 +1,5 @@
+Dataset file: pneumoniamnist_64.npz
+Format: NumPy compressed archive (.npz)
+MD5: 8f4eceb4ccffa70c672198ea285246c6
+SHA256: 97c5a52c65a74f6c5b77a3d8b3bb8aba58276d5a1aaa3b0340d079e54f8e9756
+See CITATION.md for dataset attribution guidance.

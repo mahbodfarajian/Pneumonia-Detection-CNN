@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Jupyter transient files
+*.log
+
+# Training outputs (keep results folder tracked with .gitkeep)
+results/*.keras
+results/*.h5
+results/*.png
+results/*.jpg
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
